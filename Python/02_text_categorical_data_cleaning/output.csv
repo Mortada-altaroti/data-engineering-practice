@@ -1,0 +1,79 @@
+ticket_id,branch_code,issue_type,contact_channel,satisfaction,customer_name,day,wait_min,order_value_sar,phone_number,wait_type,value_segment,day_week
+TKT-0079,KHB,account,phone,dissatisfied, Noor Amir,Tuesday,10,657,,short,medium,weekday
+TKT-0078,DMM,account,chat,neutral,Hassan Amir,Monday,198,618,00966500000078,long,medium,weekday
+TKT-0081,KHB,billing,chat,neutral,  MAHA AMIR ,Thursday,41,774,00966500000081,medium,medium,weekday
+TKT-0029,KHB,billing,email,satisfied,LINA SALEM,Monday,45,683,00966500000029,medium,medium,weekday
+TKT-0006,DMM,delivery,chat,neutral,Hassan Alwan,Saturday,16,1021,,medium,high,weekend
+TKT-0018,DMM,account,chat,neutral,Hassan Nasser,Thursday,220,1034,00966500000018,long,high,weekday
+TKT-0035,JED,billing,email,satisfied,RANA SALEM,Sunday,180,891,00966500000035,long,high,weekend
+TKT-0074,JED,billing,email,satisfied,Omar Amir  ,Thursday,198,1073,00966500000074,long,high,weekday
+TKT-0075,RUH,billing,chat,neutral,  SARA AMIR ,Friday,99,982,00966500000075,long,high,weekday
+TKT-0084,JED,billing,chat,neutral,Khalid Amir,Sunday,125,865,00966500000084,long,high,weekend
+TKT-0062,JED,account,email,satisfied,Omar Hadi  ,Saturday,151,839,00966500000062,long,high,weekend
+TKT-0083,JED,account,email,satisfied,RANA AMIR,Saturday,134,410,00966500000083,long,low,weekend
+TKT-0038,KHB,billing,email,satisfied,Omar Faris  ,Wednesday,171,85,00966500000038,long,low,weekday
+TKT-0073,DMM,billing,phone,dissatisfied, Amina Amir,Wednesday,189,371,00966500000073,long,low,weekday
+TKT-0014,JED,returns,email,satisfied,Omar Nasser  ,Sunday,60,917,00966500000014,long,high,weekend
+TKT-0043,RUH,account,phone,dissatisfied, Noor Faris,Monday,114,826,00966500000043,long,medium,weekday
+TKT-0066,KHB,delivery,chat,neutral,Hassan Hadi,Wednesday,174,1164,00966500000066,long,high,weekday
+TKT-0045,RUH,delivery,chat,neutral,  MAHA FARIS ,Wednesday,127,215,00966500000045,long,low,weekday
+TKT-0058,DMM,account,phone,dissatisfied,Zaid Mansour,Tuesday,186,735,00966500000058,long,medium,weekday
+TKT-0036,KHB,account,chat,neutral,Khalid Salem,Monday,220,553,00966500000036,long,medium,weekday
+TKT-0017,DMM,account,email,satisfied,LINA NASSER,Wednesday,180,163,00966500000017,long,low,weekday
+TKT-0039,KHB,delivery,chat,neutral,  SARA FARIS ,Thursday,184,748,00966500000039,long,medium,weekday
+TKT-0070,DMM,account,phone,dissatisfied,Zaid Hadi,Sunday,113,904,00966500000070,long,high,weekend
+TKT-0020,RUH,delivery,email,satisfied,Faisal Nasser  ,Saturday,1,605,00966500000020,short,medium,weekend
+TKT-0072,KHB,delivery,chat,neutral,Khalid Hadi,Tuesday,135,579,00966500000072,long,medium,weekday
+TKT-0024,RUH,returns,chat,neutral,Khalid Nasser,Wednesday,16,670,00966500000024,medium,medium,weekday
+TKT-0047,JED,returns,email,satisfied,RANA FARIS,Friday,88,306,00966500000047,long,low,weekday
+TKT-0011,KHB,delivery,email,satisfied,RANA ALWAN,Thursday,45,566,00966500000011,medium,medium,weekday
+TKT-0001,JED,returns,phone,dissatisfied, Amina Alwan,Monday,0,644,00966500000001,short,medium,weekday
+TKT-0052,RUH,delivery,phone,dissatisfied,Yusuf Mansour,Wednesday,38,280,00966500000052,medium,low,weekday
+TKT-0007,RUH,returns,phone,dissatisfied, Noor Alwan,Sunday,20,787,00966500000007,medium,medium,weekend
+TKT-0040,JED,account,phone,dissatisfied,Yusuf Faris,Friday,136,475,00966500000040,long,medium,weekday
+TKT-0041,JED,returns,email,satisfied,LINA FARIS,Saturday,186,943,00966500000041,long,high,weekend
+TKT-0056,JED,delivery,email,satisfied,Faisal Mansour  ,Sunday,112,293,00966500000056,long,low,weekend
+TKT-0019,JED,billing,phone,dissatisfied, Noor Nasser,Friday,0,722,,short,medium,weekday
+TKT-0042,DMM,account,chat,neutral,Hassan Faris,Sunday,8,254,00966500000042,short,low,weekend
+TKT-0065,KHB,billing,email,satisfied,LINA HADI,Tuesday,110,592,00966500000065,long,medium,weekday
+TKT-0009,KHB,delivery,chat,neutral,  MAHA ALWAN ,Tuesday,30,813,00966500000009,medium,medium,weekday
+TKT-0064,RUH,returns,phone,dissatisfied,Yusuf Hadi,Monday,106,358,,long,low,weekday
+TKT-0048,RUH,delivery,chat,neutral,Khalid Faris,Saturday,49,98,00966500000048,long,low,weekend
+TKT-0037,JED,billing,phone,dissatisfied, Amina Faris,Tuesday,38,137,00966500000037,medium,low,weekday
+TKT-0030,JED,delivery,chat,neutral,Hassan Salem,Tuesday,46,800,00966500000030,long,medium,weekday
+TKT-0067,DMM,billing,phone,dissatisfied, Noor Hadi,Thursday,164,514,00966500000067,long,medium,weekday
+TKT-0031,JED,returns,phone,dissatisfied, Noor Salem,Wednesday,50,319,,long,low,weekday
+TKT-0046,JED,account,phone,dissatisfied,Zaid Faris,Thursday,134,423,00966500000046,long,low,weekday
+TKT-0060,JED,delivery,chat,neutral,Khalid Mansour,Thursday,185,1138,00966500000060,long,high,weekday
+TKT-0044,DMM,account,email,satisfied,Faisal Faris  ,Tuesday,95,332,00966500000044,long,low,weekday
+TKT-0025,KHB,billing,phone,dissatisfied, Amina Salem,Thursday,20,540,00966500000025,medium,medium,weekday
+TKT-0016,JED,account,phone,dissatisfied,Yusuf Nasser,Tuesday,120,150,00966500000016,long,low,weekday
+TKT-0002,DMM,account,email,satisfied,Omar Alwan  ,Tuesday,1,111,00966500000002,short,low,weekday
+TKT-0023,RUH,returns,email,satisfied,RANA NASSER,Tuesday,15,852,00966500000023,short,high,weekday
+TKT-0068,KHB,billing,email,satisfied,Faisal Hadi  ,Friday,15,462,00966500000068,short,low,weekday
+TKT-0051,RUH,billing,chat,neutral,  SARA MANSOUR ,Tuesday,111,696,00966500000051,long,medium,weekday
+TKT-0076,RUH,billing,phone,dissatisfied,Yusuf Amir,Saturday,187,878,00966500000076,long,high,weekend
+TKT-0005,RUH,delivery,email,satisfied,LINA ALWAN,Friday,15,1086,00966500000005,short,high,weekday
+TKT-0061,JED,delivery,phone,dissatisfied, Amina Hadi,Friday,77,1112,00966500000061,long,high,weekday
+TKT-0010,KHB,account,phone,dissatisfied,Zaid Alwan,Wednesday,40,241,00966500000010,medium,low,weekday
+TKT-0059,DMM,billing,email,satisfied,RANA MANSOUR,Wednesday,4,1047,00966500000059,short,high,weekday
+TKT-0050,RUH,returns,email,satisfied,Omar Mansour  ,Monday,46,995,00966500000050,long,high,weekday
+TKT-0053,RUH,account,email,satisfied,LINA MANSOUR,Thursday,102,189,00966500000053,long,low,weekday
+TKT-0012,JED,account,chat,neutral,Khalid Alwan,Friday,46,501,00966500000012,long,medium,weekday
+TKT-0004,JED,account,phone,dissatisfied,Yusuf Alwan,Thursday,10,124,00966500000004,short,low,weekday
+TKT-0082,KHB,billing,phone,dissatisfied,Zaid Amir,Friday,100,449,00966500000082,long,low,weekday
+TKT-0034,RUH,account,phone,dissatisfied,Zaid Salem,Saturday,120,969,00966500000034,long,high,weekend
+TKT-0015,JED,account,chat,neutral,  SARA NASSER ,Monday,90,956,00966500000015,long,high,weekday
+TKT-0033,DMM,billing,chat,neutral,  MAHA SALEM ,Friday,90,1060,00966500000033,long,high,weekday
+TKT-0032,RUH,account,email,satisfied,Faisal Salem  ,Thursday,60,267,00966500000032,long,low,weekday
+TKT-0021,RUH,delivery,chat,neutral,  MAHA NASSER ,Sunday,5,1008,00966500000021,short,high,weekend
+TKT-0026,RUH,billing,email,satisfied,Omar Salem  ,Friday,25,1099,00966500000026,medium,high,weekday
+TKT-0069,DMM,delivery,chat,neutral,  MAHA HADI ,Saturday,46,1125,00966500000069,long,high,weekend
+TKT-0080,RUH,billing,email,satisfied,Faisal Amir  ,Wednesday,179,436,00966500000080,long,low,weekday
+TKT-0028,JED,returns,phone,dissatisfied,Yusuf Salem,Sunday,40,631,00966500000028,medium,medium,weekend
+TKT-0063,KHB,billing,chat,neutral,  SARA HADI ,Sunday,75,761,00966500000063,long,medium,weekend
+TKT-0003,JED,returns,chat,neutral,  SARA ALWAN ,Wednesday,5,930,00966500000003,short,high,weekday
+TKT-0055,RUH,account,phone,dissatisfied, Noor Mansour,Saturday,199,345,00966500000055,long,low,weekend
+TKT-0077,DMM,delivery,email,satisfied,LINA AMIR,Sunday,64,1151,00966500000077,long,high,weekend
+TKT-0054,KHB,account,chat,neutral,Hassan Mansour,Friday,49,527,00966500000054,long,medium,weekday
+TKT-0027,DMM,billing,chat,neutral,  SARA SALEM ,Saturday,30,384,00966500000027,medium,low,weekend
