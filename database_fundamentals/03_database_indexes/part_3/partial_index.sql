@@ -1,9 +1,9 @@
 -- Partial Index: order dates for pending orders only.
-CREATE INDEX inx_orders_cust_order_date_statue
+CREATE INDEX idx_orders_pending_order_date
 ON orders (order_date)
 WHERE order_status = 'Pending';
 
--- Retrieve order dates for all pending orders.
+-- Retrieve pending orders within a specified date range.
 SELECT *
 FROM orders
 WHERE order_status = 'Pending' AND order_date BETWEEN '2025-11-20' AND '2025-11-27';

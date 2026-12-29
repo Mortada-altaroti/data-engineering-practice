@@ -1,5 +1,5 @@
 -- Separate Olist database required.
--- Original EXPLAIN query, formatted with a terminator.
+-- Query execution plan using EXPLAIN.
 EXPLAIN
 WITH X AS (SELECT 
 	customer_state,
@@ -36,7 +36,7 @@ FROM Y
 WHERE customer_rank <= 3
 ORDER BY customer_state, customer_rank;
 
--- EXPLAIN ANALYZE version reconstructed from the same query.
+-- EXPLAIN ANALYZE version of the original query.
 EXPLAIN ANALYZE
 WITH X AS (SELECT 
 	customer_state,

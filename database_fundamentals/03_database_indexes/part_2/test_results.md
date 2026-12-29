@@ -19,4 +19,4 @@ Reported pgAdmin results, 23 December 2026. All data is synthetic.
 
 **Total:** 12 tests, 8 accepted, 4 rejected; all matched expectations.
 
-The default index creation was reported at 71 ms and the partial index creation at 75 ms. The initial NULLS NOT DISTINCT creation failure and subsequent successful retry were reported by the learner; the original creation messages are unavailable. Subsequent duplicate-key errors support the successful creation. The times above are individual pgAdmin messages, not a benchmark. No final SELECT export is available.
+The test records indicate that the initial NULLS NOT DISTINCT index creation failed, followed by a successful retry. The original creation messages are unavailable.

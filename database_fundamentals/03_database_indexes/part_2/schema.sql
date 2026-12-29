@@ -1,4 +1,4 @@
--- Training schema supplied by the instructor. PostgreSQL 15+.
+-- Provided employee schema for PostgreSQL 15+ index testing.
 CREATE TABLE index_practice_employees (
     employee_id INT PRIMARY KEY,
     national_id VARCHAR(20),

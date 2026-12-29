@@ -34,4 +34,4 @@ PostgreSQL, unique indexes, NULL handling, partial indexes, integrity testing, S
 
 ## Evidence and limitations
 
-Results were recorded during testing in pgAdmin; The current scripts have not been re-executed. The original full execution plan and screenshots are not included. No measured before/after performance improvement is claimed.
+Results were recorded during testing in pgAdmin. The current scripts have not been re-executed. The original full execution plan and screenshots are not included. No measured before/after performance improvement is claimed.

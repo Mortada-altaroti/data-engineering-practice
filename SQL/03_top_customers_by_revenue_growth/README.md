@@ -14,7 +14,7 @@ Identify the top three customers per Brazilian state by revenue growth from 2017
 `customer_state`, `customer_unique_id`, `revenue_2017`, `revenue_2018`, `revenue_growth_percentage`, `customer_rank`.
 
 ## Approaches
-The original solution aggregates by customer, state and year, separates the years and joins the aggregates. The alternative, assisted optimization approach, uses conditional aggregation to avoid that extra join. Both rank by rounded growth; ties have no explicit secondary ordering.
+The original solution aggregates by customer, state and year, separates the years and joins the aggregates. The assisted optimization approach uses conditional aggregation to eliminate the additional join. Both rank by rounded growth; ties have no explicit secondary ordering.
 
 ## Files
 - `solution.sql`: Original query using separate yearly aggregations
