@@ -19,4 +19,4 @@ Reported pgAdmin results, 23 December 2026. All data is synthetic.
 
 **Total:** 12 tests, 8 accepted, 4 rejected; all matched expectations.
 
-The test records indicate that the initial NULLS NOT DISTINCT index creation failed, followed by a successful retry. The original creation messages are unavailable.
+The standard unique index creation took 71 ms, and the partial unique index creation took 75 ms. The test records indicate that the initial NULLS NOT DISTINCT index creation failed, followed by a successful retry. The original creation messages are unavailable. These timings represent individual pgAdmin operations, not performance benchmarks.
