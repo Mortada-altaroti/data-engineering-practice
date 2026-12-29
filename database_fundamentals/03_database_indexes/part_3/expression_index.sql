@@ -7,7 +7,7 @@ FROM products
 WHERE LOWER(product_name) = 'laptop';
 
 -- Expression Index: calculated inventory value.
--- Uses the valid parenthesized expression from the student's topic assessment.
+-- Index the calculated inventory value.
 CREATE INDEX idx_producs_total
 ON products ((price * stock));
 

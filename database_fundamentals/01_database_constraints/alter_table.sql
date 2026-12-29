@@ -1,4 +1,4 @@
--- Independent written exercises; prerequisite tables are required.
+-- PostgreSQL ALTER TABLE examples; prerequisite tables are required.
 ALTER TABLE employees
 ADD PRIMARY KEY (employee_id);
 

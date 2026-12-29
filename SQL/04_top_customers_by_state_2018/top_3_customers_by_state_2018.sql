@@ -1,4 +1,3 @@
--- SQL Practice | Day 15
 -- Top 3 customers by total spending in each state in 2018.
 -- Include customers with at least 3 distinct delivered orders.
 -- Database: PostgreSQL

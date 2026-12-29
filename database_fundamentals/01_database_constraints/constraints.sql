@@ -42,4 +42,4 @@ CREATE TABLE inventory (
     product_id INT,
     warehouse_id INT,
     PRIMARY KEY (product_id, warehouse_id)
-);ٍ
+);

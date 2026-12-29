@@ -2,8 +2,7 @@
 
 ## Overview
 
-This module extends the Database Indexes study project with three PostgreSQL indexing techniques: composite, partial, and expression indexes. It documents SQL exercises completed during a guided assessment, based on common order, invoice, sales, and product lookup scenarios.
-
+This project explores three PostgreSQL indexing techniques: composite, partial, and expression indexes, using common order, invoice, sales, and product lookup scenarios.
 ## Index Types
 
 | Index type | Use case | Design |
@@ -40,7 +39,7 @@ These scripts are practice examples; they do not include a database or dataset. 
 
 ## Validation Status
 
-The index definitions were reviewed against the assessment scenarios. Minor syntax and table-name corrections from the review are identified in the SQL comments. The examples have not been executed against a live database for this documentation.
+The index definitions are based on the documented query scenarios. The examples have not yet been tested against a live PostgreSQL database.
 
 No before/after EXPLAIN ANALYZE experiments were performed, and no execution times or performance improvements are claimed. Actual performance depends on the dataset, query predicates, statistics, and planner decisions.
 

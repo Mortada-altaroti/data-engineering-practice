@@ -45,11 +45,6 @@ Python, Pandas, NumPy, data extraction, data cleaning, data transformation, stan
 
 The raw dataset was transformed into three structured CSV files, preserving all records, standardizing categorical values, converting indicators to Boolean values, and formatting contact dates as YYYY-MM-DD. The datasets are prepared for future PostgreSQL integration; database loading is not part of this project.
 
-## How to Run
-
-1. Install dependencies: `pip install -r requirements.txt`.
-2. Open `bank_marketing_cleaning.ipynb` in Jupyter from the repository root.
-3. Run all cells to regenerate the processed CSV files.
 
 ## Data Source
 

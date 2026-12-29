@@ -17,4 +17,4 @@ Reported execution: 12/12 matched expectations; 3 accepted and 9 rejected.
 | 11 | Table-level CHECK | Rejected | Rejected | Yes |
 | 12 | CHECK | Rejected | Rejected | Yes |
 
-Original SQLSTATE retained for test 02: `23505` (duplicate primary key). Other rejection codes were not retained. Results are reported from the study archive, not independently rerun.
+Original SQLSTATE retained for test 02: `23505` (duplicate primary key). Other rejection codes were not retained. Results are based on recorded test outcomes, not independently rerun.

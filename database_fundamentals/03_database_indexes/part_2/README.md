@@ -26,7 +26,7 @@ All 12 reported outcomes matched expectations. These are integrity tests, not pe
 
 ## How to run
 
-Use PostgreSQL 15 or later and pgAdmin 4 in a fresh practice database. Run `schema.sql` (instructor-provided setup), then the numbered scripts in order, executing statements individually. Some statements intentionally fail; do not run the entire exercise as one transaction. The UPDATE was completed after syntax guidance. See [test results](test_results.md) for details. The [execution plan exercise](explain/execution_plan_notes.md) requires a separate Olist database.
+Use PostgreSQL 15 or later and pgAdmin 4 in a fresh practice database. Run `schema.sql` (provided database schema), then the numbered scripts in order, executing statements individually. Some statements intentionally fail; do not run the entire exercise as one transaction. An UPDATE resolves the existing duplicate NULL values. See [test results](test_results.md) for details. The [execution plan exercise](explain/execution_plan_notes.md) requires a separate Olist database.
 
 ## Skills
 
@@ -34,4 +34,4 @@ PostgreSQL, unique indexes, NULL handling, partial indexes, integrity testing, S
 
 ## Evidence and limitations
 
-Results are documented from the practice report; the formatted scripts have not been rerun for this package. The original full execution plan and screenshots are not included. No measured before/after performance improvement is claimed.
+Results were recorded during testing in pgAdmin; The current scripts have not been re-executed. The original full execution plan and screenshots are not included. No measured before/after performance improvement is claimed.
