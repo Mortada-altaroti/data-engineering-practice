@@ -1,0 +1,61 @@
+customer_id,full_name,email,phone_number,city,registration_date
+P008,Abdullah Alzahrani,abdullah.alzahrani.8@example.com,+966500010008,Khubar,21 Apr 2026
+P056,Reem Alharbi,reem.alharbi.56@example.com,+966500010056,Khubar,2026-01-29
+P024,Fatimah Alsaeed,fatimah.alsaeed.24@example.com,+966500010024,Al Hasa,2026-04-22
+P003,Mohammed Alnasser,mohammed.alnasser.3@example.com,+966500010003,Qatiff,15 Jun 2026
+P015,Omar Alshammari,omar.alshammari.15@example.com,+966500010015,Qatif,2026-04-09
+P011,Ahmed Alsaeed,ahmed.alsaeed.11@example.com,+966500010011,Jeddah,27 Sep 2026
+P052,Khalid Alsaeed,khalid.alsaeed.52@example.com,+966500010052,Riyad,19 Mar 2026
+P031,Fahad Alghamdi,fahad.alghamdi.31@example.com,+966500010031,Dammam,2026-02-16
+P023,Mohammed Alqahtani,mohammed.alqahtani.23@example.com,+966500010023,Jeddah,19 Mar 2026
+P027,Fatimah Alqahtani,fatimah.alqahtani.27@example.com,,Qatif,08 Aug 2026
+P048,Abdullah Alsaeed,,+966500010048,Al Hasa,26 Aug 2026
+P053,Maryam Alshammari,maryam.alshammari.53@example.com,,Jeddah,09 Jan 2026
+P055,Sara Alzahrani,sara.alzahrani.55@example.com,+966500010055,Dammam,13 Sep 2026
+P017,Hassan Alshammari,,+966500010017,Jeddah,2026-01-28
+P037,Maryam Alsaeed,maryam.alsaeed.37@example.com,+966500010037,Dammam,17 Jul 2026
+P013,Huda Alhassan,huda.alhassan.13@example.com,+966500010013,Dammam,2026-07-03
+P051,Reem Aljaber,reem.aljaber.51@example.com,+966500010051,Qatif,16 Jan 2026
+P022,Amal Alsaeed,amal.alsaeed.22@example.com,+966500010022,Riyadh,20 Jul 2026
+P005,Amal Alhassan,amal.alhassan.5@example.com,,Jedda,2026-04-28
+P004,Fatimah Alharbi,fatimah.alharbi.4@example.com,+966500010004,Riyad,2026-06-15
+P026,Abdullah Aljaber,,+966500010026,Khobar,17 May 2026
+P049,Fahad Aljaber,fahad.aljaber.49@example.com,+966500010049,Dammam,07 Mar 2026
+P059,Reem Alghamdi,,+966500010059,Jeddah,2026-08-31
+P018,Sara Alsaeed,sara.alsaeed.18@example.com,+966500010018,Al Ahsa,2026-08-31
+P046,Omar Alqahtani,omar.alqahtani.46@example.com,+966500010046,Riyadh,31 Jul 2026
+P033,Ahmed Alhassan,,+966500010033,Qatif,26 Sep 2026
+P054,Abdullah Alharbi,abdullah.alharbi.54@example.com,+966500010054,Al Ahsa,07 Feb 2026
+P060,Huda Alnasser,huda.alnasser.60@example.com,+966500010060,Al Hasa,23 Feb 2026
+P058,Amal Alzahrani,amal.alzahrani.58@example.com,+966500010058,Riyadh,02 Mar 2026
+P025,Huda Alharbi,huda.alharbi.25@example.com,+966500010025,Dammam,04 Feb 2026
+P032,Fatimah Alnasser,fatimah.alnasser.32@example.com,+966500010032,Khubar,12 Apr 2026
+P044,Maryam Alghamdi,maryam.alghamdi.44@example.com,+966500010044,Khubar,05 Mar 2026
+P006,Reem Alsaeed,reem.alsaeed.6@example.com,+966500010006,Al Hasa,2026-01-30
+P034,Amal Aljaber,amal.aljaber.34@example.com,+966500010034,Riyadh,26 Aug 2026
+P016,Huda Alqahtani,huda.alqahtani.16@example.com,+966500010016,Riyad,2026-04-22
+P010,Omar Alzahrani,omar.alzahrani.10@example.com,+966500010010,Riyadh,24 Feb 2026
+P021,Omar Alharbi,omar.alharbi.21@example.com,+966500010021,Qatif,2026-07-19
+P036,Abdullah Alqahtani,abdullah.alqahtani.36@example.com,+966500010036,Al Hasa,11 Jan 2026
+P019,Mohammed Alzahrani,mohammed.alzahrani.19@example.com,,Dammam,25 Jun 2026
+P050,Maryam Alnasser,maryam.alnasser.50@example.com,+966500010050,Khobar,04 May 2026
+P009,Omar Alhassan,omar.alhassan.9@example.com,+966500010009,Qatif,24 Apr 2026
+P038,Abdullah Alhassan,abdullah.alhassan.38@example.com,+966500010038,Khobar,31 Jan 2026
+P007,Huda Aljaber,huda.aljaber.7@example.com,+966500010007,Dammam,14 Apr 2026
+P029,Mohammed Alhassan,mohammed.alhassan.29@example.com,+966500010029,Jeddah,2026-02-27
+P045,Ahmed Alzahrani,ahmed.alzahrani.45@example.com,+966500010045,Qatif,2026-04-02
+P030,Nora Alhassan,nora.alhassan.30@example.com,+966500010030,Al Ahsa,2026-04-23
+P041,Reem Alzahrani,reem.alzahrani.41@example.com,+966500010041,Jeddah,19 Mar 2026
+P035,Hassan Alnasser,hassan.alnasser.35@example.com,+966500010035,Jeddah,2026-08-05
+P012,Ali Alsaeed,ali.alsaeed.12@example.com,+966500010012,Al Hasa,01 Apr 2026
+P001,Khalid Alharbi,khalid.alharbi.1@example.com,+966500010001,Damam,2026-04-17
+P047,Huda Alghamdi,huda.alghamdi.47@example.com,+966500010047,Jeddah,2026-02-26
+P043,Nora Alsaeed,nora.alsaeed.43@example.com,+966500010043,Dammam,11 Jun 2026
+P028,Ali Alghamdi,ali.alghamdi.28@example.com,+966500010028,Riyad,2026-08-08
+P042,Hassan Alqahtani,hassan.alqahtani.42@example.com,+966500010042,Al Ahsa,27 Jul 2026
+P020,Mohammed Alrashid,mohammed.alrashid.20@example.com,+966500010020,Khubar,2026-07-28
+P057,Ahmed Alharbi,ahmed.alharbi.57@example.com,+966500010057,Qatif,22 Jul 2026
+P014,Abdullah Alnasser,abdullah.alnasser.14@example.com,+966500010014,Khobar,15 May 2026
+P040,Ali Alzahrani,ali.alzahrani.40@example.com,,Riyad,2026-09-13
+P039,Maryam Aljaber,maryam.aljaber.39@example.com,+966500010039,Qatif,2026-09-27
+P002,Reem Alshammari,reem.alshammari.2@example.com,+966500010002,Khubar,28 Feb 2026

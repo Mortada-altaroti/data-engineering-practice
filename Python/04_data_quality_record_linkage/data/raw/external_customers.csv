@@ -1,0 +1,31 @@
+external_customer_id,full_name,email,city
+PE003,Sara Alzahrani,sara.alzahrani.55@example.com,Damam
+PE014,Khhalid Alharbi,khalid.alharbi.1@example.com,Dammam
+PE017,Nora Alsaeed,nora.alsaeed.43@example.com,Dammam
+PE026,Nora Alqahtani,nora.alqahtani.126@example.com,Qatif
+PE030,Omar Alnasser,omar.alnasser.130@example.com,Jedda
+PE004,Maaryam Alshammari,maryam.alshammari.53@example.com,Jeddah
+PE018,Abbdullah Alzahrani,abdullah.alzahrani.8@example.com,Khubar
+PE006,Reeem Alsaeed,reem.alsaeed.6@example.com,Al Hasa
+PE029,Fatimah Alrashid,fatimah.alrashid.129@example.com,Khobar
+PE023,Ahmed Alnasser,ahmed.alnasser.123@example.com,Qatif
+PE009,Fatimah Alharbi,fatimah.alharbi.4@example.com,Riyad
+PE022,Fatimah Alghamdi,fatimah.alghamdi.122@example.com,Dammam
+PE005,Ahmed Alsaeed,ahmed.alsaeed.11@example.com,Jeddah
+PE024,Khalid Alghamdi,,Al Hasa
+PE020,Amal Alrashid,,Qatif
+PE001,Maryam Alghamdi,maryam.alghamdi.44@example.com,Khobar
+PE021,Ahmed Alqahtani,ahmed.alqahtani.121@example.com,Qatiff
+PE013,Mohammed Alnasser,mohammed.alnasser.3@example.com,Qatif
+PE028,Khalid Alrashid,,Qatif
+PE008,Abbdullah Alhassan,abdullah.alhassan.38@example.com,Khobar
+PE012,Ammal Aljaber,amal.aljaber.34@example.com,Riyad
+PE027,Huda Alzahrani,huda.alzahrani.127@example.com,Damam
+PE010,Moohammed Alqahtani,mohammed.alqahtani.23@example.com,Jeddah
+PE016,Noora Alhassan,nora.alhassan.30@example.com,Al Ahsa
+PE002,Huuda Alqahtani,huda.alqahtani.16@example.com,Riyadh
+PE015,Mohammed Alrashid,mohammed.alrashid.20@example.com,Khubar
+PE007,Omar Alhassan,omar.alhassan.9@example.com,Qatif
+PE019,Ali Alhassan,ali.alhassan.119@example.com,Qatif
+PE025,Hassan Alharbi,hassan.alharbi.125@example.com,Riyadh
+PE011,Omar Alzahrani,omar.alzahrani.10@example.com,Riyadh
