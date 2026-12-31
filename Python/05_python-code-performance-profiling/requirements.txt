@@ -1,0 +1,7 @@
+pandas
+numpy
+ipython
+jupyter
+line_profiler
+memory_profiler
+psutil
